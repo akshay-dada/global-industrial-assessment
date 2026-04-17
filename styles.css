@@ -1,0 +1,247 @@
+:root {
+    --text-dark: #2c353c; 
+    --text-light: #5a646c;
+    --border-color: #d8dde3;
+    --bg-main: #f4f6f8;
+    --btn-pink: #e790a1;
+    --btn-pink-hover: #d67a8c;
+    --font-family: 'Kanit', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+}
+
+.main-container {
+    max-width: 1440px; 
+    margin: 0 auto;
+    padding: 60px 40px;
+}
+
+/* Header & Checkout Area */
+.bundle-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 40px;
+    gap: 40px;
+}
+
+.header-text {
+    max-width: 800px;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.section-desc {
+    font-size: 16px;
+    color: var(--text-light);
+    line-height: 1.5;
+}
+
+.bundle-checkout {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    min-width: 200px;
+}
+
+.total-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-light);
+    letter-spacing: 1px;
+}
+
+.total-price {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.add-all-btn {
+    background-color: var(--btn-pink);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-family: var(--font-family);
+}
+
+.add-all-btn:hover {
+    background-color: var(--btn-pink-hover);
+}
+
+/* Carousel Layout */
+.carousel-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.carousel-track {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.nav-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #9aa5b1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.nav-btn:hover {
+    color: var(--text-dark);
+}
+
+.nav-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Product Card (Checkbox Label) */
+.product-card {
+    position: relative;
+    flex: 0 0 240px; 
+    height: 320px;
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    scroll-snap-align: start;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+
+.product-checkbox {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.custom-checkbox {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    height: 20px;
+    width: 20px;
+    border: 2px solid var(--border-color);
+    background-color: #fff;
+    border-radius: 3px;
+    z-index: 2;
+}
+
+.product-checkbox:checked ~ .custom-checkbox {
+    background-color: var(--text-dark);
+    border-color: var(--text-dark);
+}
+
+.product-checkbox:checked ~ .custom-checkbox:after {
+    content: "";
+    position: absolute;
+    display: block;
+    left: 6px;
+    top: 2px;
+    width: 4px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Card Content */
+.img-wrapper {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.img-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.product-info {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+    background-color: #fcfdfd;
+}
+
+.product-title {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--text-dark);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+/* The Plus Divider */
+.plus-divider {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text-dark);
+    flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .bundle-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .bundle-checkout {
+        align-items: flex-start;
+    }
+}

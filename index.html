@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Industrial - Bundle Consumables</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="main-container">
+        
+        <header class="bundle-header">
+            <div class="header-text">
+                <h2 class="section-title">Recommended Consumables</h2>
+                <p class="section-desc">Lorem ipsum dolor sit amet consectetur. Scelerisque odio pulvinar semper eget eros euismod arcu. Egestas quisque nulla laoreet etiam porttitor leo.</p>
+            </div>
+            
+            <div class="bundle-checkout">
+                <span class="total-label">TOTAL PRICE</span>
+                <span class="total-price" id="grandTotal">$0.00</span>
+                <button id="addAllBtn" class="add-all-btn">Add All To Cart</button>
+            </div>
+        </header>
+
+        <section class="carousel-container">
+            <button class="nav-btn prev-btn" aria-label="Scroll left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 19l-7-7 7-7"/></svg>
+            </button>
+
+            <div class="carousel-track" id="productTrack">
+                
+                <label class="product-card">
+                    <input type="checkbox" class="product-checkbox" data-price="11.50" checked>
+                    <span class="custom-checkbox"></span>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/150x150/e9ecef/495057?text=Box" alt="Cardboard Box">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Global Industrial™ Cube Cardboard Corrugated Boxes, 5"...</h3>
+                        <span class="price">$11.50</span>
+                    </div>
+                </label>
+
+                <div class="plus-divider">+</div>
+
+                <label class="product-card">
+                    <input type="checkbox" class="product-checkbox" data-price="87.95" checked>
+                    <span class="custom-checkbox"></span>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/150x150/e9ecef/495057?text=Stretch+Wrap" alt="Stretch Wrap">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Global Industrial™ Stretch Wrap Film 20" x 5000' x 80 Gauge Clear...</h3>
+                        <span class="price">$87.95</span>
+                    </div>
+                </label>
+
+                <div class="plus-divider">+</div>
+
+                <label class="product-card">
+                    <input type="checkbox" class="product-checkbox" data-price="979.00">
+                    <span class="custom-checkbox"></span>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/150x150/e9ecef/495057?text=Pallet+Cone" alt="Pallet Cones">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Global Industrial™ "Do Not Stack" Printed Pallet Cones, White...</h3>
+                        <span class="price">$979.00</span>
+                    </div>
+                </label>
+
+                <div class="plus-divider">+</div>
+
+                <label class="product-card">
+                    <input type="checkbox" class="product-checkbox" data-price="979.00">
+                    <span class="custom-checkbox"></span>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/150x150/e9ecef/495057?text=Duct+Tape" alt="Duct Tape">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Duck® Colored Duct Tape, 1.88"W x 15 yds - 3" Core - Neon Green</h3>
+                        <span class="price">$979.00</span>
+                    </div>
+                </label>
+
+            </div>
+
+            <button class="nav-btn next-btn" aria-label="Scroll right">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
